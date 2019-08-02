@@ -9,7 +9,7 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 ### Information Collection and Use
 
-For a better experience, while using our app, I may require you to provide us with certain personally identifiable information. The information may include the app's visit count, visit time , and other app usage information.
+For a better experience, while using our app, I may require you to provide us with certain personally identifiable information. The information may include the app's visit count, visit time, search histories, and other app usage information.
 
 The app does use third party services that may collect information used to identify you.
 
