@@ -1,5 +1,5 @@
 # Privacy Policy
-Kevin Chris built the Image Search S app as a Free app. This SERVICE is provided by Kevin Chris at no cost and is intended for use as is.
+Kevin Chris built the Image Search S app as a Free app. This app is provided by Kevin Chris at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my app.
 
@@ -27,7 +27,7 @@ I want to inform you that whenever you use my app, in a case of an error in the 
 
 ### Links to Other Sites
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+This app may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
 
 ### Changes to This Privacy Policy
 
